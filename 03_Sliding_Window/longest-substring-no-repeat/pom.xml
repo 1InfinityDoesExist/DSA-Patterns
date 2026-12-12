@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>com.codivora.education.03.03_sliding_window</groupId>
+    <artifactId>sliding-window-examples</artifactId>
+    <version>1.0.0</version>
+  </parent>
+  <artifactId>longest-substring-no-repeat</artifactId>
+</project>
